@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026.12",
+    "tag": "오픈",
+    "title": "우주데브리스, 포렌식 전문가를 위한 무료 온라인 분석 도구 DebrisLens 오픈",
+    "body": "국내 디지털 포렌식 전문가를 위한 Android·iOS 추출물 분석 도구를 무료로 열었습니다. 설치 없이 브라우저에서 바로 쓸 수 있습니다.",
+    "href": "https://lens.uzudebris.com/",
+    "logo": "/images/brand/uzudebris-logo.webp",
+    "logoAlt": "우주데브리스 UZUDEBRIS 로고",
+    "logoWidth": 900,
+    "logoHeight": 234
+  },
+  {
     "date": "협약 소식",
     "tag": "MOU",
     "title": "아이티모스, 독립영화사 은하미디어랩과 IP 업무협약(MOU) 체결",
